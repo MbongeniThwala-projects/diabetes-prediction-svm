@@ -1,21 +1,21 @@
-# 🏥 Diabetes Prediction using Support Vector Machine (SVM)
+# Diabetes Prediction using Support Vector Machine (SVM)
 
 A binary classification model that predicts whether a patient has diabetes using the PIMA Indians Diabetes dataset and a Support Vector Machine (SVM) algorithm.
 
-## 📌 Overview
+## Overview
 
 This project implements a **supervised SVM classifier** to a real-world healthcare dataset. The model learns a hyperplane that separates diabetic from non-diabetic patients, then classifies new data points based on which side of the hyperplane they fall on.
 
 This type of predictive modelling is applicable to **personalised health interventions** and clinical decision-support systems.
 
-## 🗂️ Dataset
+## Dataset
 
 - **Source:** PIMA Indians Diabetes Dataset (`diabetes.csv`)
 - **Subjects:** Women only
 - **Features:** Pregnancies, Glucose, Blood Pressure, Skin Thickness, Insulin, BMI, Diabetes Pedigree Function, Age
 - **Target:** Diabetic (1) or Non-Diabetic (0)
 
-## 🔍 What This Project Covers
+## What This Project Covers
 
 - Data loading and statistical analysis
 - Class distribution analysis (diabetic vs. non-diabetic)
@@ -25,7 +25,7 @@ This type of predictive modelling is applicable to **personalised health interve
 - Evaluating accuracy on both training and test sets
 - Making predictions on new patient data
 
-## 🛠 Tech Stack
+## Tech Stack
 
 | Tool | Purpose |
 |------|---------|
@@ -33,11 +33,11 @@ This type of predictive modelling is applicable to **personalised health interve
 | Pandas / NumPy | Data manipulation |
 | scikit-learn | SVM, StandardScaler, accuracy metrics |
 
-## 📈 Results
+## Results
 
 The SVM classifier achieves strong accuracy on the test set, demonstrating that clinical features are informative predictors of diabetes risk when appropriately scaled.
 
-## 🚀 How to Run
+## How to Run
 
 ```bash
 git clone https://github.com/MbongeniThwala-projects/diabetes-prediction-svm.git
@@ -48,7 +48,7 @@ pip install scikit-learn pandas numpy
 jupyter notebook Diabetes_Prediction_using_SVM.ipynb
 ```
 
-## 💡 Key Learnings
+## Key Learnings
 
 - Feature standardisation is critical for SVM; the algorithm is sensitive to feature scale
 - SVMs are particularly effective for binary classification problems with clear class boundaries
